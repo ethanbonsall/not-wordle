@@ -1,6 +1,6 @@
 /**
  * DO NOT MODIFY.
- * 
+ *
  * This component stores the functionality for the keyboard. The keyboard component
  * contains all of the keys, including the enter and backspace keys.
  */
@@ -21,7 +21,6 @@ export default function Keyboard({
   onBackspace,
   guesses,
 }: KeyboardProps) {
-
   return (
     <div className="flex flex-col gap-2 items-center">
       <div className="flex flex-row gap-2">
