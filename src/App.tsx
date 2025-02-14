@@ -198,7 +198,7 @@ export default function App() {
       });
       setCurrentGuess("");
     }
-    if (activeRow >= 5) {
+    if (activeRow >= 5 && isValid) {
       setTimeout(() => setGameOver(true), 100);
     }
   };

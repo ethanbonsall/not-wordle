@@ -49,7 +49,7 @@ function stateForTile(
 ) {
   const targetLetterCount = (target.match(/letter/g) || []).length;
   let guessLetterCount = 0;
-  for (let i = 0; i > 5 - letterPosition; i++) {
+  for (let i = 0; i < 5 - letterPosition; i++) {
     if (target[letterPosition + i] === letter) {
       guessLetterCount++;
     }
