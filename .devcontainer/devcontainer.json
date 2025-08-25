@@ -1,5 +1,5 @@
 {
-    "name": "COMP 426 a04 Container",
+    "name": "Ethan Bonsall Web",
     "dockerFile": "Dockerfile",
     
     // Forward ports
@@ -17,7 +17,7 @@
                 "editor.formatOnSave": true,
                 "editor.formatOnSaveMode": "file",
                 "[typescript]": {
-                    "editor.defaultFormatter": "esbenp.prettier-vscode"
+                    "editor.defaultFormatter": "vscode.typescript-language-features"
                 }
             }
         }
