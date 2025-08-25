@@ -1,4 +1,4 @@
-# a04: Wordle
+# Wordle
 
 This assignment uses React, compiled and run using a Vite server.
 
